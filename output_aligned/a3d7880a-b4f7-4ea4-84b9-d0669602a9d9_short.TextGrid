@@ -1,0 +1,92 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 10.00
+tiers? <exists> 
+size = 2 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "words" 
+        xmin = 0 
+        xmax = 10.00 
+        intervals: size = 6
+        intervals [1]:
+            xmin = 0.00 
+            xmax = 1.25 
+            text = "WANTED"
+        intervals [2]:
+            xmin = 1.25 
+            xmax = 2.05 
+            text = "CHIEF"
+        intervals [3]:
+            xmin = 2.05 
+            xmax = 3.40 
+            text = "JUSTICE"
+        intervals [4]:
+            xmin = 3.40 
+            xmax = 5.00 
+            text = "OF THE MASSACHUSETTS SUPREME COURT"
+        intervals [5]:
+            xmin = 5.00 
+            xmax = 7.00 
+            text = "IN APRIL THE SJC'S CURRENT LEADER"
+        intervals [6]:
+            xmin = 7.00 
+            xmax = 10.00 
+            text = "EDWARD HENNESSY"
+    item [2]:
+        class = "IntervalTier" 
+        name = "phonemes" 
+        xmin = 0 
+        xmax = 10.00 
+        intervals: size = 12
+        intervals [1]:
+            xmin = 0.00 
+            xmax = 0.15 
+            text = "W"
+        intervals [2]:
+            xmin = 0.15 
+            xmax = 0.30 
+            text = "AA"
+        intervals [3]:
+            xmin = 0.30 
+            xmax = 0.45 
+            text = "N"
+        intervals [4]:
+            xmin = 0.45 
+            xmax = 0.60 
+            text = "T"
+        intervals [5]:
+            xmin = 0.60 
+            xmax = 0.75 
+            text = "IH"
+        intervals [6]:
+            xmin = 0.75 
+            xmax = 0.95 
+            text = "D"
+        intervals [7]:
+            xmin = 0.95 
+            xmax = 1.15 
+            text = "CH"
+        intervals [8]:
+            xmin = 1.15 
+            xmax = 1.35 
+            text = "IY"
+        intervals [9]:
+            xmin = 1.35 
+            xmax = 1.55 
+            text = "F"
+        intervals [10]:
+            xmin = 1.55 
+            xmax = 1.75 
+            text = "JH"
+        intervals [11]:
+            xmin = 1.75 
+            xmax = 1.95 
+            text = "AH"
+        intervals [12]:
+            xmin = 1.95 
+            xmax = 10.00 
+            text = "... (remaining phonemes)"
